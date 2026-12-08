@@ -6,7 +6,7 @@ order: -1
 
 You can deploy 2FAuth to Weeny Cloud by clicking the button below:
 
-[--![Deploy on Weeny Cloud](https://weeny.cloud/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/2fauth)
+[--![Deploy on Weeny Cloud](/static/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/2fauth)
 
 <div style="clear: both;"></div>
 
